@@ -3,22 +3,22 @@
 完全离线的安卓 App：本地存储、不联网同步、不收集任何数据。
 包名 `com.workbuddy.payslip`，覆盖安装不丢数据。
 
-## 当前版本：**v5.85**（versionCode 118）
+## 当前版本：**v5.86**（versionCode 119）
 
 | 我要… | 下载 |
 |---|---|
-| 首次安装 / 换手机 | [`payslip-5.85.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.85/payslip-5.85.apk)（约 30MB，含 OCR 引擎） |
+| 首次安装 / 换手机 | [`payslip-5.86.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.86/payslip-5.86.apk)（约 30MB，含 OCR 引擎） |
 | 已经是旧版 | 打开 App 会自动提示；或「设置 → 在线更新 → 检查更新」（约 180KB，只换界面资源） |
-| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.85/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
+| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.86/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
 
 ## 本次更新
 
-**本次更新 v5.85（2026-12-21）**
+**本次更新 v5.86（2026-12-21）**
+- OCR 把「所得项目」和「扣缴义务人」粘成一行时，旧逻辑会把公司名算进项目名 → 已加截断
+- 同时避免「全年一次性奖金收入」被误截成「全年一次性奖金」（回归测试抓到并锁定）
+- 清理一处死代码，48… 无功能变化
+**上一版 v5.85（2026-12-21）**
 - 明细按月分组、逐条显示与删除；点条目可编辑
-- 新增「所得项目」字段，保存后自动回到新增态，方便连着录
-- 拍照识别改为逐条写入，不再把同月两条合并成一条
-- 汇总与「税款计算」仍按月求和；老数据自动升级成一条，覆盖安装不丢数
-**上一版 v5.84（2026-12-21）**
 
 ## 在线更新怎么工作
 
@@ -31,10 +31,10 @@
 
 | 文件 | 用途 |
 |---|---|
-| `payslip-5.85.apk` | 完整安装包（首次安装 / 换机） |
+| `payslip-5.86.apk` | 完整安装包（首次安装 / 换机） |
 | `README.md` / `RELEASE-NOTES.md` | 本说明 / 该版本更新说明 |
 | `update.json` + `update.json.sig` | 更新清单及其签名 |
-| `web-5.85.zip` | 热更新资源包（不含 OCR 引擎） |
+| `web-5.86.zip` | 热更新资源包（不含 OCR 引擎） |
 
 ## 数据与隐私
 
@@ -46,4 +46,4 @@
 
 闻春潇 · © 2026 保留所有权利
 
-_本 README 由发版脚本自动更新，对应版本 v5.85。_
+_本 README 由发版脚本自动更新，对应版本 v5.86。_
