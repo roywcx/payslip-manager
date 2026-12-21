@@ -3,22 +3,22 @@
 完全离线的安卓 App：本地存储、不联网同步、不收集任何数据。
 包名 `com.workbuddy.payslip`，覆盖安装不丢数据。
 
-## 当前版本：**v5.87**（versionCode 120）
+## 当前版本：**v5.88**（versionCode 121）
 
 | 我要… | 下载 |
 |---|---|
-| 首次安装 / 换手机 | [`payslip-5.87.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.87/payslip-5.87.apk)（约 30MB，含 OCR 引擎） |
+| 首次安装 / 换手机 | [`payslip-5.88.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.88/payslip-5.88.apk)（约 30MB，含 OCR 引擎） |
 | 已经是旧版 | 打开 App 会自动提示；或「设置 → 在线更新 → 检查更新」（约 180KB，只换界面资源） |
-| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.87/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
+| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.88/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
 
 ## 本次更新
 
-**本次更新 v5.87（2026-12-21）**
+**本次更新 v5.88（2026-12-21）**
+- 一致时：`版本：v5.88（Android · 本地存储版）`
+- 热更新过：`版本：界面资源 v5.87 · 安装包 v5.86`
+**上一版 v5.87（2026-12-21）**
 - 列：月份 / 所得项目 / 申报收入 / 已申报税额 / 录入时间
 - 同月多条逐条导出，末尾一行合计（条数 + 收入 + 税额）
-- 只录个税也能导出（不再提示“暂无数据”）
-**上一版 v5.86（2026-12-21）**
-- OCR 把「所得项目」和「扣缴义务人」粘成一行时，旧逻辑会把公司名算进项目名 → 已加截断
 
 ## 在线更新怎么工作
 
@@ -31,10 +31,10 @@
 
 | 文件 | 用途 |
 |---|---|
-| `payslip-5.87.apk` | 完整安装包（首次安装 / 换机） |
+| `payslip-5.88.apk` | 完整安装包（首次安装 / 换机） |
 | `README.md` / `RELEASE-NOTES.md` | 本说明 / 该版本更新说明 |
 | `update.json` + `update.json.sig` | 更新清单及其签名 |
-| `web-5.87.zip` | 热更新资源包（不含 OCR 引擎） |
+| `web-5.88.zip` | 热更新资源包（不含 OCR 引擎） |
 
 ## 数据与隐私
 
@@ -46,4 +46,4 @@
 
 闻春潇 · © 2026 保留所有权利
 
-_本 README 由发版脚本自动更新，对应版本 v5.87。_
+_本 README 由发版脚本自动更新，对应版本 v5.88。_
