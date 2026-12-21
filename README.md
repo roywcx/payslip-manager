@@ -3,22 +3,22 @@
 完全离线的安卓 App：本地存储、不联网同步、不收集任何数据。
 包名 `com.workbuddy.payslip`，覆盖安装不丢数据。
 
-## 当前版本：**v5.84**（versionCode 117）
+## 当前版本：**v5.85**（versionCode 118）
 
 | 我要… | 下载 |
 |---|---|
-| 首次安装 / 换手机 | [`payslip-5.84.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.84/payslip-5.84.apk)（约 30MB，含 OCR 引擎） |
+| 首次安装 / 换手机 | [`payslip-5.85.apk`](https://github.com/roywcx/payslip-manager/releases/download/v5.85/payslip-5.85.apk)（约 30MB，含 OCR 引擎） |
 | 已经是旧版 | 打开 App 会自动提示；或「设置 → 在线更新 → 检查更新」（约 180KB，只换界面资源） |
-| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.84/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
+| 看这次改了什么 | [`RELEASE-NOTES.md`](https://github.com/roywcx/payslip-manager/releases/download/v5.85/RELEASE-NOTES.md) · [全部版本](https://github.com/roywcx/payslip-manager/releases) |
 
 ## 本次更新
 
-**本次更新 v5.84（2026-12-21）**
-- 个税 App 的「收入纳税明细」是竖排版式（月份一行、收入一行、已申报税额一行），老解析要求月份和金额同行 → 一条都读不出
-- 改为按月分块解析，按「收入 / 已申报税额」等标签取值；同行老版式仍兼容
-- 同月多笔（正常工资 + 全年一次性奖金）自动累加；重复 OCR 行只算一次
-- OCR 把中文拆成「所 得 项 目」也能正确合并（只合并同行，不跨行）
-**上一版 v5.83（2026-12-21）**
+**本次更新 v5.85（2026-12-21）**
+- 明细按月分组、逐条显示与删除；点条目可编辑
+- 新增「所得项目」字段，保存后自动回到新增态，方便连着录
+- 拍照识别改为逐条写入，不再把同月两条合并成一条
+- 汇总与「税款计算」仍按月求和；老数据自动升级成一条，覆盖安装不丢数
+**上一版 v5.84（2026-12-21）**
 
 ## 在线更新怎么工作
 
@@ -31,10 +31,10 @@
 
 | 文件 | 用途 |
 |---|---|
-| `payslip-5.84.apk` | 完整安装包（首次安装 / 换机） |
+| `payslip-5.85.apk` | 完整安装包（首次安装 / 换机） |
 | `README.md` / `RELEASE-NOTES.md` | 本说明 / 该版本更新说明 |
 | `update.json` + `update.json.sig` | 更新清单及其签名 |
-| `web-5.84.zip` | 热更新资源包（不含 OCR 引擎） |
+| `web-5.85.zip` | 热更新资源包（不含 OCR 引擎） |
 
 ## 数据与隐私
 
@@ -46,4 +46,4 @@
 
 闻春潇 · © 2026 保留所有权利
 
-_本 README 由发版脚本自动更新，对应版本 v5.84。_
+_本 README 由发版脚本自动更新，对应版本 v5.85。_
